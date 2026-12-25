@@ -249,6 +249,11 @@ img, svg {
   object-fit: contain;
 }
 
+.navbar .nav-logo img {
+  border-radius: 50%;
+  object-fit: cover;
+}
+
 .nav-menu {
   display: flex;
   align-items: center;
